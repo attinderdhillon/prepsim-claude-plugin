@@ -2,6 +2,9 @@
 
 Practise exam questions and review completed tests with [PrepSim](https://aynadhillon.com) from inside Claude Code.
 
+
+PrepSim's AI connections are for adult users only: you must be 18 or older and confirm your age when you connect your PrepSim account.
+
 ## What it does
 
 - **Daily practice**: answer PrepSim questions one at a time (`/prepsim:practice`)
