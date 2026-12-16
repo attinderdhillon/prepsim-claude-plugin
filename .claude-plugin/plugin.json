@@ -1,6 +1,6 @@
 {
   "name": "prepsim",
-  "description": "Practise exam questions and review completed tests with PrepSim",
+  "description": "Exam practice and test review for JEE, NEET, UGC NET, UPSC, IELTS, PTE, TOEFL, TOEIC and CELPIP, with weak-topic drills and spaced-repetition mistake review.",
   "version": "0.1.0",
   "author": {
     "name": "PrepSim",
@@ -13,5 +13,21 @@
   "supportUrl": "https://aynadhillon.com/contact",
   "repository": "https://github.com/attinderdhillon/prepsim-claude-plugin",
   "documentationUrl": "https://aynadhillon.com/guides/connect-ai-chat-mcp-guide",
-  "termsOfServiceUrl": "https://aynadhillon.com/terms"
+  "termsOfServiceUrl": "https://aynadhillon.com/terms",
+  "keywords": [
+    "exam-prep",
+    "education",
+    "practice-questions",
+    "jee",
+    "neet",
+    "ugc-net",
+    "upsc",
+    "ielts",
+    "pte",
+    "toefl",
+    "toeic",
+    "celpip",
+    "tutor",
+    "spaced-repetition"
+  ]
 }
