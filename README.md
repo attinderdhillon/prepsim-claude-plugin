@@ -19,7 +19,7 @@ Practice scores are not official exam scores.
 Add the marketplace (replace the placeholder with the public repository URL once it is published):
 
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add attinderdhillon/prepsim-claude-plugin
 ```
 
 Then install the plugin:
