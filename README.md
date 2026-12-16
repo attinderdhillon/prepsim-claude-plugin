@@ -40,3 +40,11 @@ The first time a PrepSim tool is used, Claude Code will ask you to sign in to Pr
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+## Example prompts
+
+- "Give me 5 UGC NET Paper 1 practice questions, one at a time."
+- "Review my last PrepSim test and tell me my weakest topics."
+- "Give me a weak-topic drill for JEE Advanced."
+- "Show the mistakes due for review today and quiz me on them."
+- "Save this question to my mistake queue with a note."
