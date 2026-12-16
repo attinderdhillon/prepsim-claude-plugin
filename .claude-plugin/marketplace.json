@@ -1,0 +1,14 @@
+{
+  "name": "prepsim",
+  "description": "PrepSim exam practice and review plugin for Claude Code",
+  "owner": {
+    "name": "PrepSim"
+  },
+  "plugins": [
+    {
+      "name": "prepsim",
+      "source": "./",
+      "description": "Practise exam questions and review completed tests with PrepSim"
+    }
+  ]
+}

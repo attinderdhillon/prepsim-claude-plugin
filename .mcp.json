@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prepsim": {
+      "type": "http",
+      "url": "https://aynadhillon.com/api/mcp"
+    }
+  }
+}

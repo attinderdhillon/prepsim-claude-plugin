@@ -1,0 +1,10 @@
+{
+  "name": "prepsim",
+  "description": "Practise exam questions and review completed tests with PrepSim",
+  "version": "0.1.0",
+  "author": {
+    "name": "PrepSim"
+  },
+  "homepage": "https://aynadhillon.com",
+  "license": "MIT"
+}
