@@ -9,5 +9,9 @@
   "homepage": "https://aynadhillon.com",
   "license": "MIT",
   "displayName": "PrepSim",
-  "privacyPolicyUrl": "https://aynadhillon.com/privacy"
+  "privacyPolicyUrl": "https://aynadhillon.com/privacy",
+  "supportUrl": "https://aynadhillon.com/contact",
+  "repository": "https://github.com/attinderdhillon/prepsim-claude-plugin",
+  "documentationUrl": "https://aynadhillon.com/guides/connect-ai-chat-mcp-guide",
+  "termsOfServiceUrl": "https://aynadhillon.com/terms"
 }
