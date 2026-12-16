@@ -8,5 +8,6 @@
   },
   "homepage": "https://aynadhillon.com",
   "license": "MIT",
-  "displayName": "PrepSim"
+  "displayName": "PrepSim",
+  "privacyPolicyUrl": "https://aynadhillon.com/privacy"
 }
